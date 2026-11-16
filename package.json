@@ -40,10 +40,7 @@
     "verify": "strapi-plugin verify"
   },
   "files": [
-    "admin",
-    "server",
-    "strapi-admin.js",
-    "strapi-server.js"
+    "dist"
   ],
   "dependencies": {
     "@onlyoffice/document-editor-react": "^2.1.0",
@@ -66,6 +63,8 @@
     "@commitlint/config-conventional": "^19.8.1",
     "@strapi/sdk-plugin": "^5.3.2",
     "@strapi/strapi": "^5.20.0",
+    "@swc/core": "^1.16.22",
+    "@swc/jest": "^0.2.39",
     "commitizen": "^4.3.1",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^8.57.1",
@@ -117,8 +116,5 @@
       "require": "./dist/server/index.js",
       "default": "./dist/server/index.js"
     }
-  },
-  "files": [
-    "dist"
-  ]
+  }
 }
